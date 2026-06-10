@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="calcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="neonOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7b00" />
+      <stop offset="100%" stop-color="#ffae00" />
+    </linearGradient>
+    <filter id="glass" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="15" flood-color="#000000" flood-opacity="0.6" />
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" rx="15" fill="#0b0f19" />
+  
+  <!-- Outer Glow Grid -->
+  <circle cx="300" cy="200" r="180" fill="#ff7b00" opacity="0.05" filter="blur(40px)" />
+  <circle cx="200" cy="150" r="120" fill="#3b82f6" opacity="0.05" filter="blur(30px)" />
+
+  <!-- Calculator Container (Glassmorphic) -->
+  <g transform="translate(180, 20)" filter="url(#glass)">
+    <rect width="240" height="360" rx="24" fill="#1e293b" fill-opacity="0.8" stroke="#334155" stroke-width="1.5" />
+    
+    <!-- Display Panel -->
+    <rect x="15" y="20" width="210" height="70" rx="12" fill="#0f172a" fill-opacity="0.9" stroke="#334155" stroke-width="1" />
+    <text x="215" y="45" fill="#94a3b8" font-family="monospace" font-size="14" text-anchor="end">128 × 56</text>
+    <text x="215" y="75" fill="#f8fafc" font-family="monospace" font-weight="bold" font-size="24" text-anchor="end">7,168</text>
+    
+    <!-- Keyboard Area -->
+    <g transform="translate(15, 105)" fill="#334155" font-family="sans-serif" font-weight="bold" font-size="16" text-anchor="middle">
+      
+      <!-- Row 1 -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="45" height="40" rx="10" fill="#475569" />
+        <text x="22.5" y="25" fill="#f8fafc">AC</text>
+        
+        <rect x="55" y="0" width="45" height="40" rx="10" fill="#475569" />
+        <text x="77.5" y="25" fill="#f8fafc">+/-</text>
+        
+        <rect x="110" y="0" width="45" height="40" rx="10" fill="#475569" />
+        <text x="132.5" y="25" fill="#f8fafc">%</text>
+        
+        <rect x="165" y="0" width="45" height="40" rx="10" fill="url(#neonOrange)" />
+        <text x="187.5" y="25" fill="#ffffff">÷</text>
+      </g>
+      
+      <!-- Row 2 -->
+      <g transform="translate(0, 50)">
+        <rect x="0" y="0" width="45" height="40" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="22.5" y="25" fill="#f8fafc">7</text>
+        
+        <rect x="55" y="0" width="45" height="40" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="77.5" y="25" fill="#f8fafc">8</text>
+        
+        <rect x="110" y="0" width="45" height="40" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="132.5" y="25" fill="#f8fafc">9</text>
+        
+        <rect x="165" y="0" width="45" height="40" rx="10" fill="url(#neonOrange)" />
+        <text x="187.5" y="25" fill="#ffffff">×</text>
+      </g>
+      
+      <!-- Row 3 -->
+      <g transform="translate(0, 100)">
+        <rect x="0" y="0" width="45" height="40" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="22.5" y="25" fill="#f8fafc">4</text>
+        
+        <rect x="55" y="0" width="45" height="40" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="77.5" y="25" fill="#f8fafc">5</text>
+        
+        <rect x="110" y="0" width="45" height="40" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="132.5" y="25" fill="#f8fafc">6</text>
+        
+        <rect x="165" y="0" width="45" height="40" rx="10" fill="url(#neonOrange)" />
+        <text x="187.5" y="25" fill="#ffffff">-</text>
+      </g>
+      
+      <!-- Row 4 -->
+      <g transform="translate(0, 150)">
+        <rect x="0" y="0" width="45" height="40" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="22.5" y="25" fill="#f8fafc">1</text>
+        
+        <rect x="55" y="0" width="45" height="40" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="77.5" y="25" fill="#f8fafc">2</text>
+        
+        <rect x="110" y="0" width="45" height="40" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="132.5" y="25" fill="#f8fafc">3</text>
+        
+        <rect x="165" y="0" width="45" height="40" rx="10" fill="url(#neonOrange)" />
+        <text x="187.5" y="25" fill="#ffffff">+</text>
+      </g>
+      
+      <!-- Row 5 -->
+      <g transform="translate(0, 200)">
+        <rect x="0" y="0" width="100" height="40" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="50" y="25" fill="#f8fafc">0</text>
+        
+        <rect x="110" y="0" width="45" height="40" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+        <text x="132.5" y="25" fill="#f8fafc">.</text>
+        
+        <rect x="165" y="0" width="45" height="40" rx="10" fill="#10b981" />
+        <text x="187.5" y="25" fill="#ffffff">=</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Side graphic annotations (futuristic math overlay) -->
+  <g stroke="#3b82f6" stroke-width="1" opacity="0.3" fill="none">
+    <path d="M 50,150 A 60,60 0 1,1 120,250" />
+    <line x1="40" y1="200" x2="130" y2="200" />
+    <text x="85" y="140" fill="#3b82f6" font-family="sans-serif" font-size="12" font-style="italic" text-anchor="middle">f(x) = sin(x)</text>
+    <text x="500" y="250" fill="#3b82f6" font-family="sans-serif" font-size="14" font-weight="bold">π ≈ 3.1415</text>
+    <path d="M 460,100 L 520,100 L 490,160 Z" />
+    <text x="490" y="90" fill="#3b82f6" font-family="sans-serif" font-size="12" text-anchor="middle">a² + b² = c²</text>
+  </g>
+</svg>

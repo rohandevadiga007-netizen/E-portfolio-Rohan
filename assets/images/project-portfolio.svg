@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cyanPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="50%" stop-color="#4facfe" />
+      <stop offset="100%" stop-color="#7f00ff" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <rect width="600" height="400" rx="15" fill="#0b0f19" />
+
+  <!-- Outer ambient glow -->
+  <circle cx="300" cy="200" r="150" fill="url(#cyanPurple)" opacity="0.1" filter="url(#glow)" />
+
+  <!-- Laptop Screen frame -->
+  <g filter="url(#shadow)">
+    <!-- Base screen -->
+    <rect x="60" y="50" width="480" height="280" rx="12" fill="#0d1117" stroke="#1f2937" stroke-width="3" />
+    <!-- Gloss reflection -->
+    <path d="M 62 52 L 538 52 L 300 240 Z" fill="#ffffff" opacity="0.02" />
+  </g>
+
+  <!-- Laptop stand/keyboard base -->
+  <path d="M 40 330 L 560 330 C 570 330, 575 335, 570 345 C 565 350, 550 355, 530 355 L 70 355 C 50 355, 35 350, 30 345 C 25 335, 30 330, 40 330 Z" fill="#1f2937" />
+  <rect x="250" y="330" width="100" height="6" fill="#111827" rx="3" />
+  
+  <!-- Website Content Preview Inside Screen -->
+  <!-- Top bar (header) -->
+  <rect x="75" y="65" width="450" height="25" rx="5" fill="#161b22" />
+  <circle cx="90" cy="77" r="4" fill="#ff7b00" />
+  <text x="105" y="81" fill="#8b949e" font-family="sans-serif" font-size="10" font-weight="bold">PORTFOLIO</text>
+  
+  <!-- Navigation links mockup -->
+  <g fill="#8b949e" font-family="sans-serif" font-size="8" text-anchor="end">
+    <text x="510" y="80">Contact</text>
+    <text x="470" y="80">Projects</text>
+    <text x="430" y="80">Skills</text>
+    <text x="395" y="80">About</text>
+  </g>
+  
+  <!-- Hero Section inside screen mockup -->
+  <!-- Left Side info -->
+  <g transform="translate(90, 110)">
+    <text x="0" y="20" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">Hi, I'm Rohan</text>
+    <text x="0" y="35" fill="url(#cyanPurple)" font-family="sans-serif" font-size="10" font-weight="bold">First-Year CS &amp; IT Student</text>
+    <!-- Description lines -->
+    <rect x="0" y="45" width="160" height="4" rx="2" fill="#30363d" />
+    <rect x="0" y="55" width="140" height="4" rx="2" fill="#30363d" />
+    <rect x="0" y="65" width="150" height="4" rx="2" fill="#30363d" />
+    
+    <!-- Buttons -->
+    <rect x="0" y="80" width="60" height="18" rx="9" fill="#21262d" stroke="#30363d" stroke-width="1" />
+    <text x="30" y="92" fill="#ffffff" font-family="sans-serif" font-size="7" text-anchor="middle">Resume</text>
+    
+    <rect x="70" y="80" width="60" height="18" rx="9" fill="url(#cyanPurple)" />
+    <text x="100" y="92" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="7" text-anchor="middle">Hire Me</text>
+  </g>
+  
+  <!-- Right Side profile card inside screen -->
+  <g transform="translate(350, 110)">
+    <rect width="130" height="130" rx="15" fill="#161b22" stroke="#30363d" stroke-width="1.5" />
+    <!-- Outer design elements inside card -->
+    <circle cx="65" cy="55" r="30" fill="url(#cyanPurple)" opacity="0.15" />
+    <!-- Avatar silhouette -->
+    <circle cx="65" cy="48" r="14" fill="url(#cyanPurple)" />
+    <path d="M 45,78 C 45,68 50,65 65,65 C 80,65 85,68 85,78" fill="url(#cyanPurple)" />
+    
+    <!-- Mini data indicators -->
+    <rect x="25" y="95" width="80" height="5" rx="2" fill="#21262d" />
+    <rect x="25" y="95" width="55" height="5" rx="2" fill="#00f2fe" />
+    
+    <rect x="25" y="108" width="80" height="5" rx="2" fill="#21262d" />
+    <rect x="25" y="108" width="70" height="5" rx="2" fill="#7f00ff" />
+  </g>
+  
+  <!-- Visual background nodes -->
+  <g opacity="0.25" stroke="#00f2fe" stroke-width="0.5" fill="none">
+    <circle cx="280" cy="130" r="3" fill="#00f2fe" />
+    <circle cx="310" cy="180" r="3" fill="#00f2fe" />
+    <circle cx="270" cy="210" r="3" fill="#00f2fe" />
+    <line x1="280" y1="130" x2="310" y2="180" />
+    <line x1="310" y1="180" x2="270" y2="210" />
+  </g>
+</svg>

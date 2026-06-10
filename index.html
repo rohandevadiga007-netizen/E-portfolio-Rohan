@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohan Devadiga | Futuristic E-Portfolio</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Personal E-Portfolio of Rohan Devadiga, a First-Year Computer Science and Information Technology Student. Showcasing web development, programming skills, projects, and academic achievements.">
+    <meta name="keywords" content="Rohan Devadiga, Portfolio, Computer Science Student, IT Student, Web Development, C Programming, Student Management System, 2D Graphics Editor">
+    <meta name="author" content="Rohan Devadiga">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rohan Devadiga | Futuristic E-Portfolio">
+    <meta property="og:description" content="Personal E-Portfolio of Rohan Devadiga, a First-Year Computer Science and Information Technology Student.">
+    <meta property="og:image" content="assets/images/profile.svg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Rohan Devadiga | Futuristic E-Portfolio">
+    <meta property="twitter:description" content="Personal E-Portfolio of Rohan Devadiga, a First-Year Computer Science and Information Technology Student.">
+    
+    <!-- Favicon Placeholder -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/profile.svg">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Page Loading Animation -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <div class="loader-ring"></div>
+            <div class="loader-logo">RD</div>
+            <span class="loader-text">Initializing System...</span>
+        </div>
+    </div>
+
+    <!-- Background Particles & Mesh -->
+    <div class="background-container">
+        <canvas id="particleCanvas"></canvas>
+        <div class="mesh-overlay"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="header sticky-nav">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="navLogo">
+                <span class="logo-accent">&lt;</span>ROHAN<span class="logo-dot">.</span>DEV<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#education" class="nav-link">Journey</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <!-- Theme Toggle Switch -->
+                <button id="themeToggle" class="theme-btn" aria-label="Toggle light and dark theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Open mobile menu" aria-expanded="false" aria-controls="navMenu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scrollProgress" class="scroll-progress-bar"></div>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="section-container hero-grid">
+                <div class="hero-content">
+                    <div class="badge-container animate-fade">
+                        <span class="hero-badge"><i class="fa-solid fa-bolt"></i> Welcome to the Future</span>
+                    </div>
+                    <h1 class="hero-title animate-title">
+                        Hi, I am <span class="gradient-text">Rohan Devadiga</span>
+                    </h1>
+                    <h2 class="hero-subtitle animate-subtitle">
+                        First-Year Computer Science &amp; Information Technology Student
+                    </h2>
+                    <p class="hero-intro animate-text">
+                        A passionate programmer, web designer, and tech enthusiast exploring the boundaries of software engineering. Turning logic into interactive digital reality.
+                    </p>
+                    <div class="typewriter-container animate-text">
+                        <span class="prefix">Focus Areas: </span>
+                        <span class="typewriter-text" id="typewriter"></span>
+                        <span class="cursor">|</span>
+                    </div>
+                    <div class="hero-btns animate-buttons">
+                        <a href="assets/docs/dummy-resume.pdf" class="btn btn-primary" download="Rohan_Devadiga_Resume.pdf">
+                            <i class="fa-solid fa-download"></i> Download Resume
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fa-solid fa-paper-plane"></i> Contact Me
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-graphic animate-graphic">
+                    <div class="profile-card-wrapper">
+                        <div class="profile-glow"></div>
+                        <div class="profile-card">
+                            <img src="assets/images/profile.svg" alt="Rohan Devadiga Profile Graphic" class="profile-img">
+                            
+                            <!-- Floater Cards -->
+                            <div class="floater floater-1">
+                                <i class="fa-solid fa-code"></i>
+                                <div>
+                                    <h4>Primary Language</h4>
+                                    <p>C / C++ / Python</p>
+                                </div>
+                            </div>
+                            <div class="floater floater-2">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                                <div>
+                                    <h4>Academic GPA</h4>
+                                    <p>9.82 / 10</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-down">
+                <a href="#about" aria-label="Scroll to about section">
+                    <span class="mouse-icon">
+                        <span class="mouse-wheel"></span>
+                    </span>
+                    <span class="scroll-text">Scroll Down</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle-tag">System Info</span>
+                    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-info">
+                        <h3>Hi, I'm a technology explorer.</h3>
+                        <p class="bio-para">
+                            Currently pursuing my B.Tech / B.E. in Computer Science and Information Technology, I am building a strong foundation in algorithmic reasoning, problem-solving, and systems design. My journey began with an insatiable curiosity about how software works under the hood.
+                        </p>
+                        <p class="bio-para">
+                            I specialize in functional programming, data structures, and translating layouts into high-performance web templates. My goal is to work at the intersection of AI, automation, and user interface design.
+                        </p>
+                        
+                        <div class="personal-details-grid">
+                            <div class="detail-item">
+                                <span class="detail-label">Current Location:</span>
+                                <span class="detail-value">Mumbai, India</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">University:</span>
+                                <span class="detail-value">Tech Institute of Engineering</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Interests:</span>
+                                <span class="detail-value">Web Dev, Algorithmic Contests, AI</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Email:</span>
+                                <span class="detail-value">rohan.devadiga@example.com</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon"><i class="fa-solid fa-code-branch"></i></div>
+                            <span class="stat-number" data-target="24">0</span>
+                            <span class="stat-label">GitHub Repos</span>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon"><i class="fa-solid fa-terminal"></i></div>
+                            <span class="stat-number" data-target="150">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">LeetCode Solved</span>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
+                            <span class="stat-number" data-target="5">0</span>
+                            <span class="stat-label">Certifications</span>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon"><i class="fa-solid fa-mug-hot"></i></div>
+                            <span class="stat-number" data-target="450">0</span>
+                            <span class="stat-label">Cups of Coffee</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle-tag">Matrix</span>
+                    <h2 class="section-title">Technical &amp; Soft <span class="gradient-text">Skills</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Technical Skills -->
+                    <div class="skills-column">
+                        <h3>Technical Arsenal</h3>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-c"></i> C Programming</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="90%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-code"></i> C++ / OOP</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="80%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-python"></i> Python Development</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="85%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-html5"></i> HTML5 &amp; CSS3</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="95%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-js"></i> JavaScript (Vanilla)</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="80%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-database"></i> SQL Databases</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="75%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-brands fa-git-alt"></i> Git &amp; GitHub</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="85%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fa-solid fa-brain"></i> Problem Solving &amp; DSA</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Soft Skills -->
+                    <div class="skills-column">
+                        <h3>Core Competencies</h3>
+                        
+                        <div class="soft-skills-grid">
+                            <div class="soft-skill-card">
+                                <div class="circular-progress-wrapper">
+                                    <svg class="circular-progress" viewBox="0 0 100 100">
+                                        <circle class="bg" cx="50" cy="50" r="40"></circle>
+                                        <circle class="bar" cx="50" cy="50" r="40" data-dash="226"></circle>
+                                    </svg>
+                                    <div class="progress-text">90%</div>
+                                </div>
+                                <h4>Communication</h4>
+                                <p>Explaining visual architectures and logic flow structures clearly.</p>
+                            </div>
+
+                            <div class="soft-skill-card">
+                                <div class="circular-progress-wrapper">
+                                    <svg class="circular-progress" viewBox="0 0 100 100">
+                                        <circle class="bg" cx="50" cy="50" r="40"></circle>
+                                        <circle class="bar" cx="50" cy="50" r="40" data-dash="238"></circle>
+                                    </svg>
+                                    <div class="progress-text">95%</div>
+                                </div>
+                                <h4>Teamwork</h4>
+                                <p>Highly collaborative mindset in project groups and hackathons.</p>
+                            </div>
+
+                            <div class="soft-skill-card">
+                                <div class="circular-progress-wrapper">
+                                    <svg class="circular-progress" viewBox="0 0 100 100">
+                                        <circle class="bg" cx="50" cy="50" r="40"></circle>
+                                        <circle class="bar" cx="50" cy="50" r="40" data-dash="201"></circle>
+                                    </svg>
+                                    <div class="progress-text">80%</div>
+                                </div>
+                                <h4>Leadership</h4>
+                                <p>Initiating coding sessions and leading project module divisions.</p>
+                            </div>
+
+                            <div class="soft-skill-card">
+                                <div class="circular-progress-wrapper">
+                                    <svg class="circular-progress" viewBox="0 0 100 100">
+                                        <circle class="bg" cx="50" cy="50" r="40"></circle>
+                                        <circle class="bar" cx="50" cy="50" r="40" data-dash="213"></circle>
+                                    </svg>
+                                    <div class="progress-text">85%</div>
+                                </div>
+                                <h4>Time Management</h4>
+                                <p>Delivering course work and side-projects effectively on schedule.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle-tag">Sandbox</span>
+                    <h2 class="section-title">My Showcase <span class="gradient-text">Projects</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card" data-project="sms">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project-sms.svg" alt="Student Management System in C Mockup">
+                            <div class="project-overlay">
+                                <span class="project-view-details">Click for System Console Demo</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">C Language</span>
+                            <h3>Student Management System</h3>
+                            <p>An advanced local file management console tool developed in C, featuring custom file parsing systems, searching, and sorting records structures.</p>
+                            <div class="project-tech-tags">
+                                <span>C Language</span>
+                                <span>File I/O</span>
+                                <span>Algorithms</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/rohandevadiga" class="project-btn" target="_blank" aria-label="GitHub Repository Student Management System"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <button class="project-btn btn-demo" data-demo-target="sms"><i class="fa-solid fa-play"></i> Live Demo</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card" data-project="editor">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project-editor.svg" alt="2D Graphics Editor Mockup">
+                            <div class="project-overlay">
+                                <span class="project-view-details">Click for Canvas Interactive Preview</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Python &amp; C++</span>
+                            <h3>2D Graphics Editor</h3>
+                            <p>A vector layout drafting desktop application, showcasing coordinate math equations, standard shape creations, vertex rendering, and image save pipelines.</p>
+                            <div class="project-tech-tags">
+                                <span>C++</span>
+                                <span>OOP</span>
+                                <span>Vector Math</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/rohandevadiga" class="project-btn" target="_blank" aria-label="GitHub Repository 2D Graphics Editor"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <button class="project-btn btn-demo" data-demo-target="editor"><i class="fa-solid fa-play"></i> Live Demo</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card" data-project="calc">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project-calc.svg" alt="Calculator App Mockup">
+                            <div class="project-overlay">
+                                <span class="project-view-details">Click to Open Interactive Calculator</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Web Frontend</span>
+                            <h3>Interactive Calculator</h3>
+                            <p>A glowing glassmorphic web calculator app with full support for basic arithmetic operations, decimal math, state history log, and full key bindings.</p>
+                            <div class="project-tech-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/rohandevadiga" class="project-btn" target="_blank" aria-label="GitHub Repository Interactive Calculator"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <button class="project-btn btn-demo" data-demo-target="calc"><i class="fa-solid fa-play"></i> Live Demo</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card" data-project="portfolio">
+                        <div class="project-img-wrapper">
+                            <img src="assets/images/project-portfolio.svg" alt="Personal Portfolio Website Mockup">
+                            <div class="project-overlay">
+                                <span class="project-view-details">You are currently exploring this system!</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Full Frontend</span>
+                            <h3>Futuristic E-Portfolio Website</h3>
+                            <p>A responsive landing portfolio page designed with canvas graphics systems, layout theme settings, custom gallery grids, lightbox sliders, and contact validation.</p>
+                            <div class="project-tech-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JS Canvas</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/rohandevadiga" class="project-btn" target="_blank" aria-label="GitHub Repository Personal Portfolio"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <button class="project-btn btn-demo" data-demo-target="portfolio"><i class="fa-solid fa-play"></i> Live Demo</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live Demo Simulation Modal (The Wow Feature!) -->
+        <div id="demoModal" class="demo-modal" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
+            <div class="demo-modal-content">
+                <button class="demo-modal-close" id="closeDemoBtn" aria-label="Close interactive demo">&times;</button>
+                <h3 id="demoTitle" class="demo-modal-title">Live Project Console</h3>
+                
+                <div class="demo-viewport">
+                    <!-- Project 1 Dynamic Console Simulator -->
+                    <div id="demo-sms-viewport" class="demo-sub-viewport">
+                        <div class="terminal-header">
+                            <span>sms_cli_system.exe - Simulation</span>
+                        </div>
+                        <div class="terminal-body" id="smsTerminalBody">
+                            <div class="terminal-line text-cyan">System database online. Type HELP or LIST, or press buttons below.</div>
+                            <div class="terminal-line">> list</div>
+                            <div class="terminal-line text-green">Found 3 student records:</div>
+                            <div class="terminal-line">  [1] Rohan Devadiga - Roll CS26001 - GPA 9.82 - Dept: CS/IT</div>
+                            <div class="terminal-line">  [2] Sneha Patel - Roll CS26042 - GPA 9.54 - Dept: CS/IT</div>
+                            <div class="terminal-line">  [3] Aarav Sharma - Roll CS26078 - GPA 9.12 - Dept: CS/IT</div>
+                            <div class="terminal-input-row">
+                                <span class="terminal-prompt">></span>
+                                <input type="text" id="smsTerminalInput" class="terminal-input" placeholder="Type command here (e.g. 'help', 'add Rohan 9.8', 'list')...">
+                            </div>
+                        </div>
+                        <div class="terminal-controls">
+                            <button class="terminal-btn" id="smsBtnList">List Records</button>
+                            <button class="terminal-btn" id="smsBtnAdd">Add Mock Record</button>
+                            <button class="terminal-btn" id="smsBtnClear">Clear Screen</button>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 Dynamic Graphics Drawing Board -->
+                    <div id="demo-editor-viewport" class="demo-sub-viewport">
+                        <div class="editor-header">
+                            <span>Interactive 2D Board Demo</span>
+                        </div>
+                        <div class="editor-workspace">
+                            <canvas id="editorDemoCanvas" width="400" height="220"></canvas>
+                            <div class="editor-side-controls">
+                                <button class="editor-tool-btn active" data-tool="rect" title="Draw Rectangle"><i class="fa-regular fa-square"></i></button>
+                                <button class="editor-tool-btn" data-tool="circle" title="Draw Circle"><i class="fa-regular fa-circle"></i></button>
+                                <button class="editor-tool-btn" data-tool="line" title="Draw Line"><i class="fa-solid fa-slash"></i></button>
+                                <button class="editor-tool-btn" id="editorBtnClear" title="Clear Canvas"><i class="fa-solid fa-trash-can"></i></button>
+                            </div>
+                        </div>
+                        <div class="editor-footer">
+                            <span>Drag and draw shapes inside the dark canvas board.</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 Actual Functioning Calculator -->
+                    <div id="demo-calc-viewport" class="demo-sub-viewport">
+                        <div class="calc-embed-wrapper">
+                            <div class="mini-calc">
+                                <div class="mini-calc-display" id="miniCalcDisplay">0</div>
+                                <div class="mini-calc-grid">
+                                    <button class="calc-key op" data-val="C">C</button>
+                                    <button class="calc-key op" data-val="Backspace"><i class="fa-solid fa-delete-left"></i></button>
+                                    <button class="calc-key op" data-val="%">%</button>
+                                    <button class="calc-key op" data-val="/">÷</button>
+                                    
+                                    <button class="calc-key num" data-val="7">7</button>
+                                    <button class="calc-key num" data-val="8">8</button>
+                                    <button class="calc-key num" data-val="9">9</button>
+                                    <button class="calc-key op" data-val="*">×</button>
+                                    
+                                    <button class="calc-key num" data-val="4">4</button>
+                                    <button class="calc-key num" data-val="5">5</button>
+                                    <button class="calc-key num" data-val="6">6</button>
+                                    <button class="calc-key op" data-val="-">-</button>
+                                    
+                                    <button class="calc-key num" data-val="1">1</button>
+                                    <button class="calc-key num" data-val="2">2</button>
+                                    <button class="calc-key num" data-val="3">3</button>
+                                    <button class="calc-key op" data-val="+">+</button>
+                                    
+                                    <button class="calc-key num wide" data-val="0">0</button>
+                                    <button class="calc-key num" data-val=".">.</button>
+                                    <button class="calc-key op solve" data-val="=">=</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 Portfolio Simulator Inside Portfolio (Inception!) -->
+                    <div id="demo-portfolio-viewport" class="demo-sub-viewport">
+                        <div class="portfolio-inception-card">
+                            <i class="fa-solid fa-display text-cyan" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                            <h4>Interactive System Check</h4>
+                            <p>You are running the main portfolio shell container. This website uses smooth scrolling navigations, dark/light toggle switches, custom performance render triggers, and fully validated input validations.</p>
+                            <div class="inception-stats">
+                                <div><strong>DOM Node Status:</strong> <span class="text-green">ONLINE</span></div>
+                                <div><strong>Theme Configuration:</strong> <span id="inceptionThemeText">Dark</span></div>
+                                <div><strong>Current Time:</strong> <span id="inceptionTimeText">Loading...</span></div>
+                            </div>
+                            <button class="btn btn-primary" id="inceptionThemeBtn">Toggle Parent Theme</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Academic & Journey Section -->
+        <div class="dual-journey-section section-padding">
+            <div class="section-container grid-2">
+                <!-- Education Section -->
+                <section id="education" class="education-section scroll-reveal">
+                    <div class="section-header">
+                        <span class="subtitle-tag">Pathways</span>
+                        <h2 class="section-title">Educational <span class="gradient-text">Timeline</span></h2>
+                        <div class="title-underline"></div>
+                    </div>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2025 - Present</div>
+                            <div class="timeline-content">
+                                <h3>B.Tech / B.E. in CS &amp; IT</h3>
+                                <h4>Tech Institute of Engineering</h4>
+                                <p>Currently in 1st Year. Focus areas: Computer Systems architecture, algorithmic structures, Object Oriented Programming, and mathematical analysis models.</p>
+                                <span class="timeline-gpa">GPA: 9.82/10.0</span>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2023 - 2025</div>
+                            <div class="timeline-content">
+                                <h3>Higher Secondary Education (Class XII)</h3>
+                                <h4>Science Junior College</h4>
+                                <p>Specialized in Physics, Chemistry, and Mathematics (PCM) with Computer Science elective modules.</p>
+                                <span class="timeline-gpa">Score: 94.5%</span>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2023</div>
+                            <div class="timeline-content">
+                                <h3>Secondary School Education (Class X)</h3>
+                                <h4>St. Xavier's High School</h4>
+                                <p>Completed matriculation with academic distinction, participating heavily in science exhibitions.</p>
+                                <span class="timeline-gpa">Score: 96.2%</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Certifications & Achievements -->
+                <section id="certifications" class="certs-section scroll-reveal">
+                    <div class="section-header">
+                        <span class="subtitle-tag">Badges</span>
+                        <h2 class="section-title">Certs &amp; <span class="gradient-text">Achievements</span></h2>
+                        <div class="title-underline"></div>
+                    </div>
+                    
+                    <div class="certs-list">
+                        <!-- Certification Card 1 -->
+                        <div class="cert-card">
+                            <div class="cert-badge-icon"><i class="fa-solid fa-certificate"></i></div>
+                            <div class="cert-info">
+                                <h4>Elite + Gold Certification in Programming in C</h4>
+                                <span class="cert-authority">NPTEL | IIT Madras (Top 1% candidate)</span>
+                                <p>Comprehensive validation of procedural C standards, pointers arrays structures, dynamic allocations, and memory layout systems.</p>
+                            </div>
+                        </div>
+
+                        <!-- Certification Card 2 -->
+                        <div class="cert-card">
+                            <div class="cert-badge-icon"><i class="fa-solid fa-award"></i></div>
+                            <div class="cert-info">
+                                <h4>Google Crash Course on Python</h4>
+                                <span class="cert-authority">Coursera Credential</span>
+                                <p>Object oriented coding models in Python, script automating utilities, lists and dictionary maps logic optimization.</p>
+                            </div>
+                        </div>
+
+                        <!-- Achievements Card -->
+                        <div class="cert-card achievement">
+                            <div class="cert-badge-icon"><i class="fa-solid fa-trophy"></i></div>
+                            <div class="cert-info">
+                                <h4>Winner - College Rookie Hackathon 2025</h4>
+                                <span class="cert-authority">Innovation Club, Tech Institute</span>
+                                <p>Secured 1st Place for building a local campus classroom slot booking layout simulator utilizing algorithmic sorting routines.</p>
+                            </div>
+                        </div>
+
+                        <!-- Achievements Card 2 -->
+                        <div class="cert-card achievement">
+                            <div class="cert-badge-icon"><i class="fa-solid fa-circle-nodes"></i></div>
+                            <div class="cert-info">
+                                <h4>Top 50 - Regional Inter-College Coding Contest</h4>
+                                <span class="cert-authority">Coding League Association</span>
+                                <p>Solved 4/5 algorithmic problems on array manipulation, prime number series, and stack-based parsing modules within the time limit.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <!-- Extracurricular Activities Section -->
+        <section id="activities" class="activities-section section-padding scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle-tag">Community</span>
+                    <h2 class="section-title">Extracurricular <span class="gradient-text">Activities</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="activities-grid">
+                    <div class="activity-card">
+                        <div class="activity-icon-box"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>College Coding Club</h3>
+                        <p class="activity-role">Core Core Working Member</p>
+                        <p>Organize weekly practice challenges for peers on arrays, loops, sorting structures, and help conduct introductory classes for C programming beginners.</p>
+                    </div>
+
+                    <div class="activity-card">
+                        <div class="activity-icon-box"><i class="fa-solid fa-handshake-angle"></i></div>
+                        <h3>Volunteering - NSS Cell</h3>
+                        <p class="activity-role">Active Volunteer Coordinator</p>
+                        <p>Led visual assets layout planning and data registration templates during localized rural outreach programs, optimizing registrations for basic healthcare drives.</p>
+                    </div>
+
+                    <div class="activity-card">
+                        <div class="activity-icon-box"><i class="fa-solid fa-basketball"></i></div>
+                        <h3>Sports - Inter-College Badminton</h3>
+                        <p class="activity-role">Team Representative</p>
+                        <p>Represented the first-year class group in the college tournament, reaching the semi-finals, establishing strategic team coordination and target focusing qualities.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Preview Card Section -->
+        <section id="resume-section" class="resume-section-view section-padding scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle-tag">Document</span>
+                    <h2 class="section-title">My Interactive <span class="gradient-text">Resume</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="resume-preview-container">
+                    <div class="resume-mock-paper">
+                        <div class="resume-mock-header">
+                            <div class="resume-mock-title">
+                                <h3>Rohan Devadiga</h3>
+                                <p>First-Year CS &amp; IT Undergrad</p>
+                            </div>
+                            <div class="resume-mock-contacts">
+                                <p><i class="fa-solid fa-envelope"></i> rohan.devadiga@example.com</p>
+                                <p><i class="fa-solid fa-location-dot"></i> Mumbai, India</p>
+                                <p><i class="fa-brands fa-github"></i> github.com/rohandevadiga</p>
+                            </div>
+                        </div>
+                        
+                        <div class="resume-mock-body">
+                            <div class="resume-mock-col-left">
+                                <div class="resume-mock-section">
+                                    <h4>Education</h4>
+                                    <h5>B.Tech/B.E. in CS/IT (Ongoing)</h5>
+                                    <p class="inst">Tech Institute of Engineering | GPA: 9.82</p>
+                                    <h5>Higher Secondary Education</h5>
+                                    <p class="inst">Science Junior College | Score: 94.5%</p>
+                                </div>
+                                <div class="resume-mock-section">
+                                    <h4>Technical Skills</h4>
+                                    <p>C, C++, Python, HTML5, CSS3, JavaScript, SQL, Git &amp; GitHub, DSA</p>
+                                </div>
+                            </div>
+                            
+                            <div class="resume-mock-col-right">
+                                <div class="resume-mock-section">
+                                    <h4>Academic Projects</h4>
+                                    <h5>Student Management System in C</h5>
+                                    <p>Created CLI parsing systems using file handling for storing structures.</p>
+                                    <h5>2D Graphics Vector Editor</h5>
+                                    <p>Developed canvas coordinate systems utilizing visual objects rendering.</p>
+                                </div>
+                                <div class="resume-mock-section">
+                                    <h4>Certifications</h4>
+                                    <p>• NPTEL Programming in C (Gold Medalist)</p>
+                                    <p>• Google Crash Course on Python (Coursera)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="resume-download-action">
+                        <h3>Need a copy for evaluations or applications?</h3>
+                        <p>Get the fully structured and formatted PDF resume directly. Click the button below to download the latest copy.</p>
+                        <a href="assets/docs/dummy-resume.pdf" class="btn btn-primary btn-large" download="Rohan_Devadiga_Resume.pdf">
+                            <i class="fa-solid fa-file-arrow-down"></i> Download Resume (PDF)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Gallery Section -->
+        <section id="gallery" class="gallery-section section-padding scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle-tag">Snapshot</span>
+                    <h2 class="section-title">Portfolio <span class="gradient-text">Gallery</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <!-- Filter Tabs -->
+                <div class="gallery-tabs">
+                    <button class="tab-btn active" data-filter="all">All Items</button>
+                    <button class="tab-btn" data-filter="projects">Projects</button>
+                    <button class="tab-btn" data-filter="certs">Certificates</button>
+                    <button class="tab-btn" data-filter="events">Events &amp; Labs</button>
+                </div>
+                
+                <!-- Gallery Grid -->
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- Item 1 (Project) -->
+                    <div class="gallery-item" data-category="projects" tabindex="0">
+                        <img src="assets/images/project-sms.svg" alt="Student Management Console System UI">
+                        <div class="gallery-item-info">
+                            <h4>Student Database System</h4>
+                            <p>CLI console layout in C</p>
+                            <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 (Project) -->
+                    <div class="gallery-item" data-category="projects" tabindex="0">
+                        <img src="assets/images/project-editor.svg" alt="2D Vector Graphics Canvas Editor Screen">
+                        <div class="gallery-item-info">
+                            <h4>2D Drawing Editor Screen</h4>
+                            <p>Interface coordinate parameters</p>
+                            <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 (Cert) -->
+                    <div class="gallery-item" data-category="certs" tabindex="0">
+                        <img src="assets/images/cert-nptel.svg" alt="NPTEL Gold Elite Programming in C Certificate">
+                        <div class="gallery-item-info">
+                            <h4>NPTEL C Programming Cert</h4>
+                            <p>Credential from IIT Madras</p>
+                            <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 (Cert) -->
+                    <div class="gallery-item" data-category="certs" tabindex="0">
+                        <img src="assets/images/cert-coursera.svg" alt="Coursera Python Verified Certificate">
+                        <div class="gallery-item-info">
+                            <h4>Google Python Crash Course Cert</h4>
+                            <p>Coursera verified profile credential</p>
+                            <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 (Project) -->
+                    <div class="gallery-item" data-category="projects" tabindex="0">
+                        <img src="assets/images/project-calc.svg" alt="Interactive Glassmorphic Web Calculator App">
+                        <div class="gallery-item-info">
+                            <h4>Web Calculator Dashboard</h4>
+                            <p>Vanilla Javascript dynamic calculations</p>
+                            <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 (Event) -->
+                    <div class="gallery-item" data-category="events" tabindex="0">
+                        <img src="assets/images/project-portfolio.svg" alt="Portfolio Inception Web Console Workspace">
+                        <div class="gallery-item-info">
+                            <h4>Development Workspace</h4>
+                            <p>E-Portfolio system design interface</p>
+                            <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Custom Image Lightbox (Gallery Popup) -->
+        <div id="lightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-hidden="true">
+            <button class="lightbox-close" id="closeLightboxBtn" aria-label="Close image popup">&times;</button>
+            <button class="lightbox-nav lightbox-prev" id="prevImageBtn" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="lightbox-nav lightbox-next" id="nextImageBtn" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+            
+            <div class="lightbox-content-wrapper">
+                <img id="lightboxImage" src="" alt="Zoomed view image">
+                <div class="lightbox-caption" id="lightboxCaption">
+                    <h4 id="lightboxTitle">Image Title</h4>
+                    <p id="lightboxSub">Category description info</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle-tag">Link Up</span>
+                    <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Contact Information Cards -->
+                    <div class="contact-info-cards">
+                        <h3>Connect with Me</h3>
+                        <p>Feel free to reach out if you have any internship opportunities, project collaborations, or questions about my academic profiles.</p>
+                        
+                        <div class="contact-card-item">
+                            <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-card-text">
+                                <h4>Email Me</h4>
+                                <a href="mailto:rohan.devadiga@example.com">rohan.devadiga@example.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card-item">
+                            <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-card-text">
+                                <h4>My Location</h4>
+                                <p>Mumbai, Maharashtra, India</p>
+                            </div>
+                        </div>
+
+                        <!-- Social links -->
+                        <div class="social-icons-wrapper">
+                            <h4>My Virtual Coordinates</h4>
+                            <div class="social-links-grid">
+                                <a href="https://github.com/rohandevadiga" target="_blank" class="social-icon-btn" aria-label="Explore my GitHub profile">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="https://linkedin.com/in/rohandevadiga" target="_blank" class="social-icon-btn" aria-label="Connect with me on LinkedIn">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </a>
+                                <a href="mailto:rohan.devadiga@example.com" class="social-icon-btn" aria-label="Send me an Email">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </a>
+                                <a href="https://instagram.com" target="_blank" class="social-icon-btn" aria-label="Find me on Instagram">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form & Map placeholder -->
+                    <div class="contact-form-wrapper">
+                        <!-- Submission State Message Box -->
+                        <div id="formFeedback" class="form-feedback-box hide">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <h4>Message Transmitted!</h4>
+                                <p>Thank you. Your inquiry has been processed successfully.</p>
+                            </div>
+                        </div>
+
+                        <form id="contactForm" novalidate>
+                            <div class="form-row">
+                                <div class="input-group">
+                                    <label for="contactName">Name</label>
+                                    <input type="text" id="contactName" name="name" required placeholder="Your Name">
+                                    <span class="error-msg" id="nameError">Name field is required.</span>
+                                </div>
+                                <div class="input-group">
+                                    <label for="contactEmail">Email</label>
+                                    <input type="email" id="contactEmail" name="email" required placeholder="Your Email Address">
+                                    <span class="error-msg" id="emailError">Please supply a valid email address.</span>
+                                </div>
+                            </div>
+                            
+                            <div class="input-group">
+                                <label for="contactSubject">Subject</label>
+                                <input type="text" id="contactSubject" name="subject" required placeholder="Topic of Message">
+                                <span class="error-msg" id="subjectError">Subject field is required.</span>
+                            </div>
+                            
+                            <div class="input-group">
+                                <label for="contactMessage">Message</label>
+                                <textarea id="contactMessage" name="message" rows="5" required placeholder="Type your message details..."></textarea>
+                                <span class="error-msg" id="messageError">Message content is empty.</span>
+                            </div>
+                            
+                            <button type="submit" id="submitFormBtn" class="btn btn-primary btn-full">
+                                <span class="btn-text">Transmit Message</span> <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Custom Map Mockup / SVG Map graphic -->
+                <div class="map-placeholder-card">
+                    <div class="map-header">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <span>Satellite Coordinates Location (Mumbai, MH, India)</span>
+                    </div>
+                    <div class="map-graphic-body">
+                        <!-- Futuristic SVG map with glowing paths -->
+                        <svg class="map-svg" viewBox="0 0 800 200">
+                            <!-- Curved grid waves -->
+                            <path d="M 0,100 C 150,150 250,50 400,100 C 550,150 650,50 800,100" fill="none" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="10 5" />
+                            <path d="M 0,50 C 100,0 300,150 400,100 C 500,50 700,200 800,150" fill="none" stroke="#1f2937" stroke-width="1" stroke-dasharray="5 5" />
+                            
+                            <!-- Location target lines -->
+                            <line x1="400" y1="0" x2="400" y2="200" stroke="#00f2fe" stroke-width="1" stroke-dasharray="4 4" opacity="0.4" />
+                            <line x1="0" y1="100" x2="800" y2="100" stroke="#00f2fe" stroke-width="1" stroke-dasharray="4 4" opacity="0.4" />
+                            
+                            <!-- Glowing Concentric rings at coordinate -->
+                            <circle cx="400" cy="100" r="40" fill="none" stroke="#00f2fe" stroke-width="0.75" stroke-dasharray="2 4" />
+                            <circle cx="400" cy="100" r="25" fill="none" stroke="#00f2fe" stroke-width="1" opacity="0.5" />
+                            <circle cx="400" cy="100" r="12" fill="none" stroke="#f857a6" stroke-width="2" />
+                            <circle cx="400" cy="100" r="4" fill="#f857a6" />
+                            
+                            <!-- Location flag description -->
+                            <g transform="translate(420, 80)">
+                                <rect width="180" height="40" rx="8" fill="#111827" stroke="#374151" stroke-width="1.5" />
+                                <text x="15" y="18" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="10">Rohan's Headquarters</text>
+                                <text x="15" y="30" fill="#9ca3af" font-family="sans-serif" font-size="8">Lat: 19.0760° N, Lon: 72.8777° E</text>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <span class="logo-accent">&lt;</span>ROHAN<span class="logo-dot">.</span>DEV<span class="logo-accent">/&gt;</span>
+                    </a>
+                    <p>Building logic, interfaces, and clean code paths. First-Year Computer Science and Information Technology Undergrad Portfolio.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#education">Timeline</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-socials">
+                    <h4>Get Connected</h4>
+                    <div class="footer-icons">
+                        <a href="https://github.com/rohandevadiga" target="_blank" aria-label="GitHub Page"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com/in/rohandevadiga" target="_blank" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="mailto:rohan.devadiga@example.com" aria-label="Send Mail"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram Page"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                    <p class="footer-contact-text">Email: rohan.devadiga@example.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rohan Devadiga. All rights reserved.</p>
+                <p class="dev-tag">Designed and Developed by <span class="gradient-text font-bold">Rohan Devadiga</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Scroll back to top of page">
+        <i class="fa-solid fa-angle-up"></i>
+    </button>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
